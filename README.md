@@ -6,9 +6,10 @@
 A cinematic UI experience inspired by **Son Goku’s Saiyan philosophy**,  
 designed to showcase **modern layouts, dark UI aesthetics, and visual storytelling**.
 
-![Status](https://img.shields.io/badge/status-complete-success)
-![UI](https://img.shields.io/badge/UI-Dark%20Theme-orange)
-![Inspired](https://img.shields.io/badge/Inspired%20By-Dragon%20Ball-red)
+<img width="1846" height="925" alt="01-Son Goku Saiyan Warrior" src="https://github.com/user-attachments/assets/be854d88-3a71-4e5e-8a1d-089c77117a3a" />
+<img width="1846" height="1517" alt="02-Son Goku Saiyan Warrior" src="https://github.com/user-attachments/assets/9b76123c-2abf-4aac-9410-7271a67b5c7c" />
+<img width="1846" height="1651" alt="03- Son Goku Saiyan Warrior" src="https://github.com/user-attachments/assets/333493b3-80bb-471a-a6a4-62368769ef68" />
+<img width="1846" height="2030" alt="04-Son Goku Saiyan Warrior" src="https://github.com/user-attachments/assets/6ad809df-e3e8-4f63-803a-1d0cfe4b09c0" />
 
 </div>
 
